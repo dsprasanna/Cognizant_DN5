@@ -16,8 +16,6 @@ Repository Link:
 https://github.com/dsprasanna/GitDemo
 ```
 
-> Replace `<your-username>` with your actual GitHub username.
-
 ---
 
 ## Tasks Performed
