@@ -22,7 +22,7 @@ GitHub Repository: **GitDemo**
 > Replace this with your repository URL:
 
 ```text
-https://github.com/<your-username>/GitDemo
+https://github.com/dsprasanna/GitDemo
 ```
 
 ---
@@ -153,7 +153,7 @@ git status
 Created a GitHub repository named **GitDemo** and added it as the remote origin.
 
 ```bash
-git remote add origin https://github.com/<your-username>/GitDemo.git
+git remote add origin https://github.com/dsprasanna/GitDemo.git
 ```
 
 Verified the remote.
